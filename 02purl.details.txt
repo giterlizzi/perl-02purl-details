@@ -5,8 +5,8 @@ Description: PURL for CPAN distributions
 Disallow-Alpha-Versions: 0
 File: 02purl.details.txt
 Intended-For: PURL compatible CPAN clients
-Last-Updated: Sat, 28 Nov 2026 22:19:03 GMT
-Line-Count: 271447
+Last-Updated: Sun, 29 Nov 2026 04:57:42 GMT
+Line-Count: 271454
 URL: https://cpan.metacpan.org/modules/02purl.details.txt
 Written-By: util/packages-to-purl using CPAN::PackageDetails 0.265
 
@@ -5077,6 +5077,7 @@ Alien::Font::Uni                     0.3  pkg:cpan/Alien-Font-Uni@0.3
 Alien::Font::Vera                  0.016  pkg:cpan/Alien-Font-Vera@0.016
 Alien::FontForge                   0.001  pkg:cpan/Alien-FontForge@0.001
 Alien::FreeImage                   1.001  pkg:cpan/Alien-FreeImage@1.001
+Alien::FreeType                     0.01  pkg:cpan/Alien-FreeType@0.01
 Alien::GCrypt                      1.006005000  pkg:cpan/Alien-GCrypt@1.6.5.0
 Alien::GEOS                         0.01  pkg:cpan/Alien-GEOS@0.01
 Alien::GMP                          1.16  pkg:cpan/Alien-GMP@1.16
@@ -5200,6 +5201,7 @@ Alien::Qhull::Install::Files       v8.0.2.2  pkg:cpan/Alien-Qhull@v8.0.2.2
 Alien::QtSmoke                     4.003003  pkg:cpan/Alien-QtSmoke@4.3.3
 Alien::ROOT                        v5.34.36.1  pkg:cpan/Alien-ROOT@v5.34.36.1
 Alien::RRDtool                      0.06  pkg:cpan/Alien-RRDtool@0.06
+Alien::RmlUi                        0.02  pkg:cpan/Alien-RmlUi@0.02
 Alien::Role                         2.88  pkg:cpan/Alien-Build@2.88
 Alien::Role::Alt                    0.05  pkg:cpan/Alien-Role-Alt@0.05
 Alien::Role::Dino                   0.08  pkg:cpan/Alien-Role-Dino@0.08
@@ -34221,13 +34223,13 @@ CPAN::Flatten::Tree                undef  pkg:cpan/CPAN-Flatten@0.01
 CPAN::HTTP::Client                 1.9602  pkg:cpan/CPAN@2.41
 CPAN::HTTP::Credentials            1.9601  pkg:cpan/CPAN@2.41
 CPAN::HandleConfig                 5.5013  pkg:cpan/CPAN@2.41
-CPAN::InGit                        0.007  pkg:cpan/CPAN-InGit@0.007
-CPAN::InGit::Advisories            0.007  pkg:cpan/CPAN-InGit@0.007
-CPAN::InGit::ArchiveTree           0.007  pkg:cpan/CPAN-InGit@0.007
-CPAN::InGit::DistTree              0.007  pkg:cpan/CPAN-InGit@0.007
-CPAN::InGit::MirrorTree            0.007  pkg:cpan/CPAN-InGit@0.007
-CPAN::InGit::MutableTree           0.007  pkg:cpan/CPAN-InGit@0.007
-CPAN::InGit::Server                0.007  pkg:cpan/CPAN-InGit@0.007
+CPAN::InGit                        0.008  pkg:cpan/CPAN-InGit@0.008
+CPAN::InGit::Advisories            0.008  pkg:cpan/CPAN-InGit@0.008
+CPAN::InGit::ArchiveTree           0.008  pkg:cpan/CPAN-InGit@0.008
+CPAN::InGit::DistTree              0.008  pkg:cpan/CPAN-InGit@0.008
+CPAN::InGit::MirrorTree            0.008  pkg:cpan/CPAN-InGit@0.008
+CPAN::InGit::MutableTree           0.008  pkg:cpan/CPAN-InGit@0.008
+CPAN::InGit::Server                0.008  pkg:cpan/CPAN-InGit@0.008
 CPAN::Index                         2.29  pkg:cpan/CPAN@2.41
 CPAN::Index::API                   0.008  pkg:cpan/CPAN-Index-API@0.008
 CPAN::Index::API::File             0.005  pkg:cpan/CPAN-Index-API@0.005
@@ -65577,7 +65579,7 @@ DateTime::TimeZone::Local           2.72  pkg:cpan/DateTime-TimeZone@2.72
 DateTime::TimeZone::Local::Android  2.72  pkg:cpan/DateTime-TimeZone@2.72
 DateTime::TimeZone::Local::Unix     2.72  pkg:cpan/DateTime-TimeZone@2.72
 DateTime::TimeZone::Local::VMS      2.72  pkg:cpan/DateTime-TimeZone@2.72
-DateTime::TimeZone::Local::Win32    2.08  pkg:cpan/DateTime-TimeZone-Local-Win32@2.08
+DateTime::TimeZone::Local::Win32    2.09  pkg:cpan/DateTime-TimeZone-Local-Win32@2.09
 DateTime::TimeZone::Local::hpux    undef  pkg:cpan/DateTime-TimeZone-HPUX@1.04
 DateTime::TimeZone::MET             2.62  pkg:cpan/DateTime-TimeZone@2.62
 DateTime::TimeZone::MST             2.62  pkg:cpan/DateTime-TimeZone@2.62
@@ -104997,9 +104999,9 @@ Graphics::Fig::Parameters          1.000008  pkg:cpan/Graphics-Fig@v1.0.8
 Graphics::Fig::Polyline            1.000008  pkg:cpan/Graphics-Fig@v1.0.8
 Graphics::Fig::Spline              1.000008  pkg:cpan/Graphics-Fig@v1.0.8
 Graphics::Fig::Text                1.000008  pkg:cpan/Graphics-Fig@v1.0.8
-Graphics::Framebuffer               8.00  pkg:cpan/Graphics-Framebuffer@8.00
-Graphics::Framebuffer::Mouse        0.03  pkg:cpan/Graphics-Framebuffer@8.00
-Graphics::Framebuffer::Splash       1.28  pkg:cpan/Graphics-Framebuffer@8.00
+Graphics::Framebuffer               8.03  pkg:cpan/Graphics-Framebuffer@8.03
+Graphics::Framebuffer::Mouse        0.03  pkg:cpan/Graphics-Framebuffer@8.03
+Graphics::Framebuffer::Splash       1.28  pkg:cpan/Graphics-Framebuffer@8.03
 Graphics::GVG                       0.92  pkg:cpan/Graphics-GVG@0.92
 Graphics::GVG::AST                  0.92  pkg:cpan/Graphics-GVG@0.92
 Graphics::GVG::AST::Circle          0.92  pkg:cpan/Graphics-GVG@0.92
@@ -202725,6 +202727,11 @@ Pongo::BSON                        undef  pkg:cpan/Pongo@1.0.1
 Pongo::CheckVersion                undef  pkg:cpan/Pongo@1.0.1
 Pongo::Client                      undef  pkg:cpan/Pongo@1.0.1
 Pongo::Logging                     undef  pkg:cpan/Pongo@1.0.1
+Pono                                0.02  pkg:cpan/Pono@0.02
+Pono::Context                      undef  pkg:cpan/Pono@0.02
+Pono::Request                      undef  pkg:cpan/Pono@0.02
+Pono::Response                     undef  pkg:cpan/Pono@0.02
+Pono::TestResponse                 undef  pkg:cpan/Pono@0.01
 Pony::Object                        1.04  pkg:cpan/Pony-Object@1.04
 Pony::Object::Throwable             1.04  pkg:cpan/Pony-Object@1.04
 Pony::Object::TieStatic            undef  pkg:cpan/Pony-Object@1.04
