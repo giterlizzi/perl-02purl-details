@@ -5,8 +5,8 @@ Description: PURL for CPAN distributions
 Disallow-Alpha-Versions: 0
 File: 02purl.details.txt
 Intended-For: PURL compatible CPAN clients
-Last-Updated: Sat, 05 Dec 2026 00:27:06 GMT
-Line-Count: 275483
+Last-Updated: Sat, 05 Dec 2026 10:00:43 GMT
+Line-Count: 275497
 URL: https://cpan.metacpan.org/modules/02purl.details.txt
 Written-By: util/packages-to-purl using CPAN::PackageDetails 0.265
 
@@ -9023,8 +9023,10 @@ App::AltSQL::View::Plugin::UnicodeBox     0  pkg:cpan/App-AltSQL@0.05
 App::AltSQL::View::Plugin::VerticalSorted     0  pkg:cpan/App-AltSQL@0.05
 App::Anarch                         0.04  pkg:cpan/anarch@0.04
 App::Angle2Zodiac                   0.01  pkg:cpan/App-Angle2Zodiac@0.01
-App::AnteREPL                       0.01  pkg:cpan/App-AnteREPL@0.01
-App::AnteREPL::Shorthand           undef  pkg:cpan/App-AnteREPL@0.01
+App::AnteREPL                       0.03  pkg:cpan/App-AnteREPL@0.03
+App::AnteREPL::Game                 0.03  pkg:cpan/App-AnteREPL@0.03
+App::AnteREPL::Game::Frame          0.03  pkg:cpan/App-AnteREPL@0.03
+App::AnteREPL::Shorthand           undef  pkg:cpan/App-AnteREPL@0.03
 App::Antigen                       0.001  pkg:cpan/App-Antigen@0.001
 App::Aphra                         0.002009  pkg:cpan/App-Aphra@0.2.9
 App::Aphra::File                   undef  pkg:cpan/App-Aphra@0.2.9
@@ -35579,6 +35581,18 @@ CTM::ReadEM::WorkOnCurrentBIMServices 0.181  pkg:cpan/CTM@0.181
 CTM::ReadEM::WorkOnExceptionAlerts 0.181  pkg:cpan/CTM@0.181
 CTM::ReadServer                    0.181  pkg:cpan/CTM@0.181
 CTime                              undef  pkg:cpan/frogbak
+CUDA::DriverAPI                    v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Buffer            v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Constants         v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Device            v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Error             v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Event             v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Graph             v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::HostBuffer        v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Kernel            v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Memory            v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Program           v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
+CUDA::DriverAPI::Stream            v0.0.1  pkg:cpan/CUDA-DriverAPI@v0.0.1
 CUI                                undef  pkg:cpan/SemMed-Interface@0.05
 CURRENT                             0.01  pkg:cpan/CURRENT@0.01
 CVS::Metrics                        0.18  pkg:cpan/CVS-Metrics@0.18
@@ -68888,7 +68902,7 @@ Dist::Zilla::MintingProfile::Default 6.040  pkg:cpan/Dist-Zilla@6.040
 Dist::Zilla::MintingProfile::DistIller::Basic 0.1411  pkg:cpan/Dist-Iller@0.1411
 Dist::Zilla::MintingProfile::FB11  0.018  pkg:cpan/Dist-Zilla-MintingProfile-FB11@0.018
 Dist::Zilla::MintingProfile::FFI    0.03  pkg:cpan/Dist-Zilla-MintingProfile-FFI@0.03
-Dist::Zilla::MintingProfile::GEEKRUTH 4.0101  pkg:cpan/Dist-Zilla-PluginBundle-GEEKRUTH@4.0101
+Dist::Zilla::MintingProfile::GEEKRUTH 5.0100  pkg:cpan/Dist-Zilla-PluginBundle-GEEKRUTH@5.0100
 Dist::Zilla::MintingProfile::IDOPEREL 1.001000  pkg:cpan/Dist-Zilla-PluginBundle-IDOPEREL@1.001000
 Dist::Zilla::MintingProfile::Iller::CSSON 0.0102  pkg:cpan/Dist-Zilla-MintingProfile-Iller-CSSON@0.0102
 Dist::Zilla::MintingProfile::JSAN   0.06  pkg:cpan/Dist-Zilla-Plugin-JSAN@0.06
@@ -69790,7 +69804,7 @@ Dist::Zilla::PluginBundle::FAYLAND  0.16  pkg:cpan/Dist-Zilla-PluginBundle-FAYLA
 Dist::Zilla::PluginBundle::FLORA    0.18  pkg:cpan/Dist-Zilla-PluginBundle-FLORA@0.18
 Dist::Zilla::PluginBundle::FakeClassic 6.040  pkg:cpan/Dist-Zilla@6.040
 Dist::Zilla::PluginBundle::Filter  6.040  pkg:cpan/Dist-Zilla@6.040
-Dist::Zilla::PluginBundle::GEEKRUTH 4.0101  pkg:cpan/Dist-Zilla-PluginBundle-GEEKRUTH@4.0101
+Dist::Zilla::PluginBundle::GEEKRUTH 5.0100  pkg:cpan/Dist-Zilla-PluginBundle-GEEKRUTH@5.0100
 Dist::Zilla::PluginBundle::GENEHACK   0.9  pkg:cpan/Dist-Zilla-PluginBundle-GENEHACK@0.9
 Dist::Zilla::PluginBundle::GPHAT    0.06  pkg:cpan/Dist-Zilla-PluginBundle-GPHAT@0.06
 Dist::Zilla::PluginBundle::GRS      0.08  pkg:cpan/Dist-Zilla-PluginBundle-GRS@0.08
@@ -76343,11 +76357,11 @@ File::FDkeeper                      0.06  pkg:cpan/File-FDkeeper@0.06
 File::FDkeeper::Client             undef  pkg:cpan/File-FDkeeper@0.06
 File::FDkeeper::Server             undef  pkg:cpan/File-FDkeeper@0.06
 File::FDpasser                      0.09  pkg:cpan/File-FDpasser@0.09
-File::FStore                       v0.8.0  pkg:cpan/File-FStore@v0.08
-File::FStore::Adder                v0.8.0  pkg:cpan/File-FStore@v0.08
-File::FStore::Base                 v0.8.0  pkg:cpan/File-FStore@v0.08
-File::FStore::File                 v0.8.0  pkg:cpan/File-FStore@v0.08
-File::FStore::Migration            v0.8.0  pkg:cpan/File-FStore@v0.08
+File::FStore                       v0.9.0  pkg:cpan/File-FStore@v0.09
+File::FStore::Adder                v0.9.0  pkg:cpan/File-FStore@v0.09
+File::FStore::Base                 v0.9.0  pkg:cpan/File-FStore@v0.09
+File::FStore::File                 v0.9.0  pkg:cpan/File-FStore@v0.09
+File::FStore::Migration            v0.9.0  pkg:cpan/File-FStore@v0.09
 File::FcntlLock                     0.22  pkg:cpan/File-FcntlLock@0.22
 File::FcntlLock::Core               0.22  pkg:cpan/File-FcntlLock@0.22
 File::FcntlLock::Errors            undef  pkg:cpan/File-FcntlLock@0.22
@@ -120262,19 +120276,19 @@ Internals                            1.1  pkg:cpan/Internals@1.1
 Internals::CountObjects             0.05  pkg:cpan/Internals-CountObjects@0.05
 Internals::DumpArenas               0.12  pkg:cpan/Internals-DumpArenas@0.12
 Internals::GraphArenas              0.01  pkg:cpan/Internals-GraphArenas@0.01
-InternetData                       2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::AsnResult            2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::Bogon                2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::Bogons               undef  pkg:cpan/InternetData@2.1.0
-InternetData::Cache                2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::Database             2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::DomainResult         2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::Error                2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::Oauth                2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::OauthAccessDeniedError 2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::OauthError           2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::OauthExpiredTokenError 2.001000  pkg:cpan/InternetData@2.1.0
-InternetData::Result               2.001000  pkg:cpan/InternetData@2.1.0
+InternetData                       2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::AsnResult            2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::Bogon                2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::Bogons               undef  pkg:cpan/InternetData@2.2.0
+InternetData::Cache                2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::Database             2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::DomainResult         2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::Error                2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::Oauth                2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::OauthAccessDeniedError 2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::OauthError           2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::OauthExpiredTokenError 2.002000  pkg:cpan/InternetData@2.2.0
+InternetData::Result               2.002000  pkg:cpan/InternetData@2.2.0
 Interpolation                       0.74  pkg:cpan/Interpolation@0.74
 Interpolation::A2A                  0.71  pkg:cpan/Interpolation@0.71
 Interpolation::A2S                  0.71  pkg:cpan/Interpolation@0.71
@@ -134713,7 +134727,7 @@ MHonArc::UTF8::VISCII              2.006024  pkg:cpan/MHonArc@2.6.24
 MIDI                                0.84  pkg:cpan/MIDI-Perl@0.84
 MIDI::ALSA                          1.22  pkg:cpan/MIDI-ALSA@1.22
 MIDI::Chord::Guitar                0.0706  pkg:cpan/MIDI-Chord-Guitar@0.0706
-MIDI::ClockDaemon                  0.0202  pkg:cpan/MIDI-ClockDaemon@0.0202
+MIDI::ClockDaemon                  0.0203  pkg:cpan/MIDI-ClockDaemon@0.0203
 MIDI::Device                       0.0305  pkg:cpan/MIDI-Device@0.0305
 MIDI::Device::DX7                  0.0101  pkg:cpan/MIDI-Device-DX7@0.0101
 MIDI::Drummer::Tiny                0.7102  pkg:cpan/MIDI-Drummer-Tiny@0.7102
@@ -136461,7 +136475,7 @@ Mail::Exchange::PropertyContainer   0.04  pkg:cpan/Mail-Exchange@0.04
 Mail::Exchange::PropertyTypes      undef  pkg:cpan/Mail-Exchange@0.04
 Mail::Exchange::Recipient           0.04  pkg:cpan/Mail-Exchange@0.04
 Mail::Exchange::Time                0.03  pkg:cpan/Mail-Exchange@0.04
-Mail::Exim::ACL::Attachments       1.007  pkg:cpan/Mail-Exim-ACL-Attachments@1.007
+Mail::Exim::ACL::Attachments       1.008  pkg:cpan/Mail-Exim-ACL-Attachments@1.008
 Mail::Exim::ACL::Geolocation       1.006  pkg:cpan/Mail-Exim-ACL-Geolocation@1.006
 Mail::Exim::MainLogParser           0.02  pkg:cpan/Mail-Exim-MainLogParser@0.02
 Mail::ExpandAliases                 0.49  pkg:cpan/Mail-ExpandAliases@0.49
@@ -252663,17 +252677,17 @@ VOMS::Lite::RSAKey                  0.20  pkg:cpan/VOMS-Lite@0.20
 VOMS::Lite::SAMLHelper              0.20  pkg:cpan/VOMS-Lite@0.20
 VOMS::Lite::VOMS                    0.20  pkg:cpan/VOMS-Lite@0.20
 VOMS::Lite::X509                    0.20  pkg:cpan/VOMS-Lite@0.20
-VPNDetection                         4.0  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::Bogon                  4.0  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::Bogons               undef  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::Cache                  4.0  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::Database               4.0  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::Error                  4.0  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::Oauth                  4.0  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::OauthAccessDeniedError   4.0  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::OauthError             4.0  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::OauthExpiredTokenError   4.0  pkg:cpan/VPNDetection@4.0.0
-VPNDetection::Result                 4.0  pkg:cpan/VPNDetection@4.0.0
+VPNDetection                       4.001000  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::Bogon                4.001000  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::Bogons               undef  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::Cache                4.001000  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::Database             4.001000  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::Error                4.001000  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::Oauth                4.001000  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::OauthAccessDeniedError 4.001000  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::OauthError           4.001000  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::OauthExpiredTokenError 4.001000  pkg:cpan/VPNDetection@4.1.0
+VPNDetection::Result               4.001000  pkg:cpan/VPNDetection@4.1.0
 VR::API                             1.06  pkg:cpan/VR-API@1.06
 VR::API::Partner                    1.01  pkg:cpan/VR-API@1.05
 VRML                                1.10  pkg:cpan/VRML@1.10
