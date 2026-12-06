@@ -5,8 +5,8 @@ Description: PURL for CPAN distributions
 Disallow-Alpha-Versions: 0
 File: 02purl.details.txt
 Intended-For: PURL compatible CPAN clients
-Last-Updated: Sun, 06 Dec 2026 01:23:13 GMT
-Line-Count: 275502
+Last-Updated: Sun, 06 Dec 2026 09:43:59 GMT
+Line-Count: 275510
 URL: https://cpan.metacpan.org/modules/02purl.details.txt
 Written-By: util/packages-to-purl using CPAN::PackageDetails 0.265
 
@@ -46839,8 +46839,8 @@ Class::Easy::Timer                 undef  pkg:cpan/Class-Easy@0.18
 Class::Entity                        0.5  pkg:cpan/Class-Entity@0.5
 Class::Enum                         0.05  pkg:cpan/Class-Enum@0.05
 Class::Enumemon                     0.01  pkg:cpan/Class-Enumemon@0.01
-Class::Enumeration                 v1.3.2  pkg:cpan/Class-Enumeration@v1.3.2
-Class::Enumeration::Builder        v1.3.2  pkg:cpan/Class-Enumeration@v1.3.2
+Class::Enumeration                 v2.0.0  pkg:cpan/Class-Enumeration@v2.0.0
+Class::Enumeration::Builder        v2.0.0  pkg:cpan/Class-Enumeration@v2.0.0
 Class::Error                        2.41  pkg:cpan/OOTools@2.41
 Class::ErrorHandler                 0.04  pkg:cpan/Class-ErrorHandler@0.04
 Class::Exception                   0.001002  pkg:cpan/Class-Generic@v0.1.1
@@ -48277,7 +48277,7 @@ Code::TidyAll::Plugin::SortLines::Naturally 0.000003  pkg:cpan/Code-TidyAll-Plug
 Code::TidyAll::Plugin::Spellunker   0.01  pkg:cpan/Code-TidyAll-Plugin-Spellunker@0.01
 Code::TidyAll::Plugin::Spellunker::Pod undef  pkg:cpan/Code-TidyAll-Plugin-Spellunker@0.01
 Code::TidyAll::Plugin::TSLint      0.001  pkg:cpan/Code-TidyAll-Plugin-TSLint@0.001
-Code::TidyAll::Plugin::Test::Vars   0.04  pkg:cpan/Code-TidyAll-Plugin-Test-Vars@0.04
+Code::TidyAll::Plugin::Test::Vars  0.04001  pkg:cpan/Code-TidyAll-Plugin-Test-Vars@0.04001
 Code::TidyAll::Plugin::TestCount   v0.0.2  pkg:cpan/Code-TidyAll-Plugin-TestCount@0.0.2
 Code::TidyAll::Plugin::UniqueLines 0.000003  pkg:cpan/Code-TidyAll-Plugin-UniqueLines@0.000003
 Code::TidyAll::Plugin::YAML        0.000001  pkg:cpan/Code-TidyAll-Plugin-YAML@0.000001
@@ -69313,6 +69313,7 @@ Dist::Zilla::Plugin::LogContextual 0.001000  pkg:cpan/Dist-Zilla-Plugin-LogConte
 Dist::Zilla::Plugin::Lump           0.10  pkg:cpan/Dist-Zilla-Plugin-Lump@0.10
 Dist::Zilla::Plugin::MAXMIND::TidyAll  0.13  pkg:cpan/Dist-Zilla-PluginBundle-MAXMIND@0.13
 Dist::Zilla::Plugin::MAXMIND::WeaverConfig  0.84  pkg:cpan/Dist-Zilla-PluginBundle-MAXMIND@0.84
+Dist::Zilla::Plugin::MaintainerPledge 0.0002  pkg:cpan/Dist-Zilla-Plugin-MaintainerPledge@0.0002
 Dist::Zilla::Plugin::MakeMaker     6.040  pkg:cpan/Dist-Zilla@6.040
 Dist::Zilla::Plugin::MakeMaker::ApacheTest  0.04  pkg:cpan/Dist-Zilla-Plugin-ApacheTest@0.04
 Dist::Zilla::Plugin::MakeMaker::Awesome  0.49  pkg:cpan/Dist-Zilla-Plugin-MakeMaker-Awesome@0.49
@@ -74272,6 +74273,11 @@ ExtUtils::Command                   7.78  pkg:cpan/ExtUtils-MakeMaker@7.78
 ExtUtils::Command::MM               7.78  pkg:cpan/ExtUtils-MakeMaker@7.78
 ExtUtils::Config                   0.010  pkg:cpan/ExtUtils-Config@0.010
 ExtUtils::Config::MakeMaker        0.010  pkg:cpan/ExtUtils-Config@0.010
+ExtUtils::Configure                 0.03  pkg:cpan/ExtUtils-Configure@0.03
+ExtUtils::Configure::Compiler       0.03  pkg:cpan/ExtUtils-Configure@0.03
+ExtUtils::Configure::Probe          0.03  pkg:cpan/ExtUtils-Configure@0.03
+ExtUtils::Configure::Provider       0.03  pkg:cpan/ExtUtils-Configure@0.03
+ExtUtils::Configure::Rules          0.03  pkg:cpan/ExtUtils-Configure@0.03
 ExtUtils::Constant                  0.25  pkg:cpan/ExtUtils-Constant@0.25
 ExtUtils::Constant::Aaargh56Hash   undef  pkg:cpan/ExtUtils-Constant@0.25
 ExtUtils::Constant::Base            0.06  pkg:cpan/ExtUtils-Constant@0.25
@@ -76814,8 +76820,8 @@ File::Raw::Archive::Writer          0.04  pkg:cpan/File-Raw-Archive@0.04
 File::Raw::Base64                   0.05  pkg:cpan/File-Raw-Base64@0.05
 File::Raw::Gzip                     0.03  pkg:cpan/File-Raw-Gzip@0.03
 File::Raw::Hash                     0.07  pkg:cpan/File-Raw-Hash@0.07
-File::Raw::JSON                     0.08  pkg:cpan/File-Raw-JSON@0.08
-File::Raw::JSON::Boolean            0.01  pkg:cpan/File-Raw-JSON@0.08
+File::Raw::JSON                     0.09  pkg:cpan/File-Raw-JSON@0.09
+File::Raw::JSON::Boolean            0.01  pkg:cpan/File-Raw-JSON@0.09
 File::Raw::Separated                0.04  pkg:cpan/File-Raw-Separated@0.04
 File::Raw::XML                      0.04  pkg:cpan/File-Raw-XML@0.04
 File::Raw::XML::Attr               undef  pkg:cpan/File-Raw-XML@0.04
@@ -77095,7 +77101,7 @@ File::Util::Manual                 4.132140  pkg:cpan/File-Util@4.132140
 File::Util::Manual::Examples       4.132140  pkg:cpan/File-Util@4.132140
 File::Util::Rename                 0.003  pkg:cpan/File-Util-Rename@0.003
 File::Util::Rename::NoClobber      0.003  pkg:cpan/File-Util-Rename@0.003
-File::Util::SecureDir              0.001000  pkg:cpan/File-Util-SecureDir@v0.1.0
+File::Util::SecureDir              0.001000  pkg:cpan/File-Util-SecureDir@v0.1.1
 File::Util::Sort                   0.012  pkg:cpan/File-Util-Sort@0.012
 File::Util::Symlink                0.006  pkg:cpan/File-Util-Symlink@0.006
 File::Util::Tempdir                0.034  pkg:cpan/File-Util-Tempdir@0.034
@@ -115182,14 +115188,14 @@ Hyper::Developer::Model::Viewer    0.100  pkg:cpan/Hyper-Developer@0.07
 Hyper::Developer::Server           undef  pkg:cpan/Hyper-Developer@0.07
 HyperWave::CSP                     0.003001  pkg:cpan/HyperWave-CSP@0.03.1
 HyperWave::CSP::Message            undef  pkg:cpan/HyperWave-CSP@0.03.1
-Hyperman                            0.71  pkg:cpan/Hyperman@0.71
-Hyperman::Event::Epoll              0.71  pkg:cpan/Hyperman@0.71
-Hyperman::Event::IOUring            0.71  pkg:cpan/Hyperman@0.71
-Hyperman::Event::Kqueue             0.71  pkg:cpan/Hyperman@0.71
-Hyperman::Event::Poll               0.71  pkg:cpan/Hyperman@0.71
-Hyperman::Future                    0.71  pkg:cpan/Hyperman@0.71
-Hyperman::Loop                      0.71  pkg:cpan/Hyperman@0.71
-Hyperman::Writer                    0.71  pkg:cpan/Hyperman@0.71
+Hyperman                            0.72  pkg:cpan/Hyperman@0.72
+Hyperman::Event::Epoll              0.72  pkg:cpan/Hyperman@0.72
+Hyperman::Event::IOUring            0.72  pkg:cpan/Hyperman@0.72
+Hyperman::Event::Kqueue             0.72  pkg:cpan/Hyperman@0.72
+Hyperman::Event::Poll               0.72  pkg:cpan/Hyperman@0.72
+Hyperman::Future                    0.72  pkg:cpan/Hyperman@0.72
+Hyperman::Loop                      0.72  pkg:cpan/Hyperman@0.72
+Hyperman::Writer                    0.72  pkg:cpan/Hyperman@0.72
 Hyperscan                           0.04  pkg:cpan/Hyperscan@0.04
 Hyperscan::Database                 0.04  pkg:cpan/Hyperscan@0.04
 Hyperscan::Matcher                  0.04  pkg:cpan/Hyperscan@0.04
@@ -166183,6 +166189,7 @@ PDL::Demos::Transform_demo         undef  pkg:cpan/PDL@2.106
 PDL::Demos::TriD1                  undef  pkg:cpan/PDL-Graphics-TriD@2.102
 PDL::Demos::TriD2                  undef  pkg:cpan/PDL-Graphics-TriD@2.102
 PDL::Demos::TriDGallery            undef  pkg:cpan/PDL-Graphics-TriD@2.102
+PDL::Demos::XGBoost                undef  pkg:cpan/PDL-ML-Engine-XGBoost@0.014
 PDL::Dims                          0.019  pkg:cpan/PDL-Dims@0.019
 PDL::DiskCache                       1.1  pkg:cpan/PDL@2.106
 PDL::Doc                           undef  pkg:cpan/PDL@2.106
@@ -166419,6 +166426,7 @@ PDL::LinearAlgebra::Trans          0.437  pkg:cpan/PDL-LinearAlgebra@0.437
 PDL::Lite                          undef  pkg:cpan/PDL@2.106
 PDL::LiteF                         undef  pkg:cpan/PDL@2.106
 PDL::Logical                       0.006005  pkg:cpan/Data-Frame@0.006005
+PDL::ML::Engine::XGBoost           0.014  pkg:cpan/PDL-ML-Engine-XGBoost@0.014
 PDL::ML::Gateway                   0.012  pkg:cpan/PDL-ML-Gateway@0.012
 PDL::ML::Hub                       0.012  pkg:cpan/PDL-ML-Hub@0.012
 PDL::ML::Metrics                   0.012  pkg:cpan/PDL-ML-Metrics@0.012
@@ -204381,7 +204389,7 @@ Plack::Handler::H2::Writer         undef  pkg:cpan/Plack-Handler-H2@0.0.5
 Plack::Handler::HTTP::Server::PSGI undef  pkg:cpan/Plack@1.0057
 Plack::Handler::HTTP::Server::Simple  0.16  pkg:cpan/HTTP-Server-Simple-PSGI@0.16
 Plack::Handler::HTTP::Server::Simple::PSGIServer  0.16  pkg:cpan/HTTP-Server-Simple-PSGI@0.16
-Plack::Handler::Hyperman            0.71  pkg:cpan/Hyperman@0.71
+Plack::Handler::Hyperman            0.72  pkg:cpan/Hyperman@0.72
 Plack::Handler::Martian             0.08  pkg:cpan/Martian@0.08
 Plack::Handler::Message::Passing   undef  pkg:cpan/Message-Passing-PSGI@0.001
 Plack::Handler::Monoceros          undef  pkg:cpan/Monoceros@0.30
@@ -214745,16 +214753,16 @@ Ring                               0.061  pkg:cpan/CNC-Cog@0.061
 RingBuffer                             5  pkg:cpan/RingBuffer@0.04
 RiveScript                         2.000004  pkg:cpan/RiveScript@v2.0.4
 RiveScript::WD                     2.000004  pkg:cpan/RiveScript@v2.0.4
-RmlUi                               0.04  pkg:cpan/RmlUi@0.04
-RmlUi::Application                  0.04  pkg:cpan/RmlUi@0.04
-RmlUi::Context                      0.04  pkg:cpan/RmlUi@0.04
-RmlUi::Document                     0.04  pkg:cpan/RmlUi@0.04
-RmlUi::Element                      0.04  pkg:cpan/RmlUi@0.04
-RmlUi::Input                        0.04  pkg:cpan/RmlUi@0.04
-RmlUi::Renderer                     0.04  pkg:cpan/RmlUi@0.04
-RmlUi::System                       0.04  pkg:cpan/RmlUi@0.04
-RmlUi::Window                       0.04  pkg:cpan/RmlUi@0.04
-RmlUi::_Handle                      0.04  pkg:cpan/RmlUi@0.04
+RmlUi                               0.05  pkg:cpan/RmlUi@0.05
+RmlUi::Application                  0.05  pkg:cpan/RmlUi@0.05
+RmlUi::Context                      0.05  pkg:cpan/RmlUi@0.05
+RmlUi::Document                     0.05  pkg:cpan/RmlUi@0.05
+RmlUi::Element                      0.05  pkg:cpan/RmlUi@0.05
+RmlUi::Input                        0.05  pkg:cpan/RmlUi@0.05
+RmlUi::Renderer                     0.05  pkg:cpan/RmlUi@0.05
+RmlUi::System                       0.05  pkg:cpan/RmlUi@0.05
+RmlUi::Window                       0.05  pkg:cpan/RmlUi@0.05
+RmlUi::_Handle                      0.05  pkg:cpan/RmlUi@0.05
 RmqPublishFactory                  undef  pkg:cpan/Stor@1.5.2
 RobotC::Wrapper                     0.01  pkg:cpan/RobotC-Wrapper@0.06
 RobotC::Wrapper::Utils                 1  pkg:cpan/RobotC-Wrapper@0.06
@@ -230860,7 +230868,7 @@ Stats::Fermi::FermiDiracStats      undef  pkg:cpan/Stats-Fermi@0.1.7
 Stats::Hawking                     0.001003  pkg:cpan/Stats-Hawking@0.1.3
 Stats::Hawking::HTRandom           undef  pkg:cpan/Stats-Hawking@0.1.3
 Stats::Hawking::HawkingTemperature undef  pkg:cpan/Stats-Hawking@0.1.3
-Stats::LikeR                       0.3502  pkg:cpan/Stats-LikeR@0.3502
+Stats::LikeR                       0.3503  pkg:cpan/Stats-LikeR@0.3503
 Stats::LikeR::Pred                  0.16  pkg:cpan/Stats-LikeR@0.16
 Stats::LikeR::Usage                0.3413  pkg:cpan/Stats-LikeR@0.3413
 Stats::LikeR::col                   0.28  pkg:cpan/Stats-LikeR@0.28
@@ -234867,7 +234875,7 @@ Task::Padre::Plugin::Deps           0.12  pkg:cpan/Task-Padre-Plugin-Deps@0.12
 Task::Padre::Plugins                0.26  pkg:cpan/Task-Padre-Plugins@0.26
 Task::Perl::Critic                 1.008  pkg:cpan/Task-Perl-Critic@1.008
 Task::Perl::Critic::IncludingOptionalDependencies 1.005  pkg:cpan/Task-Perl-Critic-IncludingOptionalDependencies@1.005
-Task::PerlCriticAllPolicies         0.08  pkg:cpan/Task-PerlCriticAllPolicies@0.08
+Task::PerlCriticAllPolicies         0.09  pkg:cpan/Task-PerlCriticAllPolicies@0.09
 Task::PerlFormance                 0.010  pkg:cpan/Task-PerlFormance@0.010
 Task::PerlX                         0.01  pkg:cpan/Task-PerlX@0.01
 Task::Plack                         0.28  pkg:cpan/Task-Plack@0.28
